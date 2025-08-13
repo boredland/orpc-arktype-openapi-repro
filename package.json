@@ -1,0 +1,22 @@
+{
+  "name": "orpc-arktype-swagger-repro",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --watch --watch-preserve-output --experimental-strip-types server.ts"
+  },
+  "dependencies": {
+    "@orpc/arktype": "^1.8.0",
+    "@orpc/client": "^1.8.0",
+    "@orpc/openapi": "^1.8.0",
+    "@orpc/server": "^1.8.0",
+    "arktype": "^2.1.20"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1"
+  }
+}
